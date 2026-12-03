@@ -1,0 +1,12 @@
+using UnityEngine;
+using UnityEngine.Audio;
+
+public class VolumeControl : MonoBehaviour
+{
+    public AudioMixer audioMixer;
+    
+    public void SetVolume(float volume)
+    {
+        audioMixer.SetFloat("Volume", (volume*100)-80);
+    }
+}
