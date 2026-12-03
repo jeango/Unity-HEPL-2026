@@ -1,10 +1,12 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Events;
 
 public class Spawner : MonoBehaviour
 {
     public GameObject objectToSpawn;
     public float timeBetweenSpawns;
+    public UnityEvent OnSpawn;
 
     void Start()
     {
@@ -17,6 +19,7 @@ public class Spawner : MonoBehaviour
     public void Spawn()
     {
         Instantiate(objectToSpawn, transform.position, Quaternion.identity);
+        OnSpawn?.Invoke();
     }
 
     public void OnAttack(InputAction.CallbackContext context)
