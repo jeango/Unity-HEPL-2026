@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Autodetruct : MonoBehaviour
+public class Autodestruct : MonoBehaviour
 {
     public float delay;
 
