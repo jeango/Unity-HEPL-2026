@@ -7,7 +7,6 @@ public class DeathController : MonoBehaviour
     void GainScore()
     {
         GameManager.OnGainScore(score);
-        print(GameManager.score);
     }
 
     public void Kill()

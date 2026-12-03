@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class MenuController : MonoBehaviour
 {
-
+    public RectTransform optionsMenu;
     public void StartGame()
     {
         GameManager.OnGameStart();
@@ -10,7 +10,7 @@ public class MenuController : MonoBehaviour
 
     public void OpenOptionsMenu()
     {
-        // TODO
+        optionsMenu.gameObject.SetActive(true);
     }
     
     public void QuitGame()
