@@ -198,6 +198,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 642245c96b04c4d82b1a5b3b81e2cde5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Damage
+  damageValue: 1
 --- !u!114 &-5640037533923926370
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -237,6 +238,8 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  initialHealth: 2
+  health: 0
 --- !u!114 &4207081920586078950
 MonoBehaviour:
   m_ObjectHideFlags: 0

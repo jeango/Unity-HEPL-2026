@@ -365,6 +365,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 642245c96b04c4d82b1a5b3b81e2cde5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Damage
+  damageValue: 1
 --- !u!114 &-1083728471385071459
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -380,3 +381,5 @@ MonoBehaviour:
   OnDeath:
     m_PersistentCalls:
       m_Calls: []
+  initialHealth: 0
+  health: 0

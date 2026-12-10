@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -5640037533923926370, guid: 15629dc5557f44d8c92523e5945f0b80, type: 3}
+      propertyPath: initialHealth
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1181192496591596014, guid: 15629dc5557f44d8c92523e5945f0b80, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.71
@@ -59,6 +63,14 @@ PrefabInstance:
     - target: {fileID: 7572483825867859134, guid: 15629dc5557f44d8c92523e5945f0b80, type: 3}
       propertyPath: speed
       value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7841264016158079803, guid: 15629dc5557f44d8c92523e5945f0b80, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 2.4960938
+      objectReference: {fileID: 0}
+    - target: {fileID: 7841264016158079803, guid: 15629dc5557f44d8c92523e5945f0b80, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.2890625
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
