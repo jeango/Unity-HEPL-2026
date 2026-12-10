@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 2499700869447360983}
   - component: {fileID: -5640037533923926370}
   - component: {fileID: 4251867482206812891}
+  - component: {fileID: 769977539201640378}
   m_Layer: 7
   m_Name: Bear
   m_TagString: Untagged
@@ -221,3 +222,29 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OnKillScore
   score: 10
+  OnDeath:
+    m_PersistentCalls:
+      m_Calls: []
+  deathEffect: {fileID: 5226231002858102918, guid: 846320b06eafb491f976a899f662597b, type: 3}
+--- !u!95 &769977539201640378
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6212206722505321922}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 577fa53213d8e49a1b56b978dbbfaa79, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
