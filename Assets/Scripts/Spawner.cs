@@ -6,6 +6,8 @@ public class Spawner : MonoBehaviour
 {
     public GameObject objectToSpawn;
     public float timeBetweenSpawns;
+    public float minYPosition;
+    public float maxYPosition;
     public UnityEvent OnSpawn;
 
     void Start()
@@ -18,15 +20,11 @@ public class Spawner : MonoBehaviour
     
     public void Spawn()
     {
-        Instantiate(objectToSpawn, transform.position, Quaternion.identity);
+        float randomY = Random.Range(minYPosition, maxYPosition);
+        Vector3 spawnPosition = new Vector3(transform.position.x, transform.position.y + randomY);
+        Instantiate(objectToSpawn, spawnPosition, Quaternion.identity);
         OnSpawn?.Invoke();
     }
 
-    public void OnAttack(InputAction.CallbackContext context)
-    {
-        if (context.performed)
-        {
-            Spawn();
-        }
-    }
+
 }
