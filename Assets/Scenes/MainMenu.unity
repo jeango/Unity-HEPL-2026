@@ -1343,7 +1343,6 @@ GameObject:
   m_Component:
   - component: {fileID: 685439624}
   - component: {fileID: 685439625}
-  - component: {fileID: 685439626}
   m_Layer: 5
   m_Name: Slider
   m_TagString: Untagged
@@ -1424,7 +1423,7 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 685439626}
+      - m_Target: {fileID: 1311579808}
         m_TargetAssemblyTypeName: VolumeControl, Assembly-CSharp
         m_MethodName: SetVolume
         m_Mode: 0
@@ -1436,19 +1435,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &685439626
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 685439623}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 940ce90d8aaed41d19f219783e32b857, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VolumeControl
-  audioMixer: {fileID: 24100000, guid: 55952276402f74950a49178cbb6ca2b2, type: 2}
 --- !u!1 &710733910
 GameObject:
   m_ObjectHideFlags: 0
@@ -1533,7 +1519,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 121.4
+  m_fontSize: 122.1
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -2502,6 +2488,7 @@ GameObject:
   - component: {fileID: 1311579802}
   - component: {fileID: 1311579806}
   - component: {fileID: 1311579807}
+  - component: {fileID: 1311579808}
   m_Layer: 5
   m_Name: MainMenu
   m_TagString: Untagged
@@ -2704,6 +2691,20 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1311579808
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311579801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 940ce90d8aaed41d19f219783e32b857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VolumeControl
+  audioMixer: {fileID: 24100000, guid: 55952276402f74950a49178cbb6ca2b2, type: 2}
+  volumeSlider: {fileID: 685439625}
 --- !u!1 &1333184211
 GameObject:
   m_ObjectHideFlags: 0

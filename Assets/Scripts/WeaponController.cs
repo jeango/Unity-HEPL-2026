@@ -11,7 +11,12 @@ public class WeaponController : MonoBehaviour
     {
         if (context.started)
         {
-            Instantiate(projectile, transform.position, Quaternion.identity);
+            GameObject spawnedProjectile = Instantiate(projectile, transform.position, Quaternion.identity);
+            MovementController movementController = spawnedProjectile.GetComponent<MovementController>();
+            if (movementController)
+            {
+                movementController.direction = transform.right;
+            }
             OnProjectileFired?.Invoke();
         }
     }
