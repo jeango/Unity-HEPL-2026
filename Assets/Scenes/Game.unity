@@ -432,6 +432,7 @@ GameObject:
   - component: {fileID: 374852226}
   - component: {fileID: 374852227}
   - component: {fileID: 374852228}
+  - component: {fileID: 374852229}
   m_Layer: 6
   m_Name: Indian
   m_TagString: Damageable
@@ -487,7 +488,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -787,7 +788,23 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  initialHealth: 0
+  OnDamageTaken:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 374852229}
+        m_TargetAssemblyTypeName: InvincibilityController, Assembly-CSharp
+        m_MethodName: TriggerInvincibility
+        m_Mode: 4
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 3
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  initialHealth: 3
+  canTakeDamage: 1
 --- !u!114 &374852226
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -910,7 +927,29 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponController
   projectilePrefab: {fileID: 6343959070021146310, guid: e6190b8a2b0c5474da54c9a3e76cf63e, type: 3}
+  enhancedProjectilePrefab: {fileID: 8862427572975898798, guid: 93fcd9806e96c479bb09bb75b10c3e97, type: 3}
+  enhancedProjectileChance: 0.5
   aimDirection: {fileID: 1945688200}
+--- !u!114 &374852229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 374852216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a460ed305fbd2445b83836171288abff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InvincibilityController
+  invincibleColor:
+    serializedVersion: 2
+    rgba: 4278190335
+  normalColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  spriteRenderer: {fileID: 374852218}
+  damageable: {fileID: 374852225}
 --- !u!1 &442139337
 GameObject:
   m_ObjectHideFlags: 0
