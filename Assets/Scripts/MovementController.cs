@@ -35,6 +35,7 @@ public class MovementController : MonoBehaviour
     // Update is called once per frame
     void FixedUpdate()
     {
+
         if (direction.x != 0)
         {
             FlipController(direction.x < 0);

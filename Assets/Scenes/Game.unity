@@ -746,12 +746,12 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 3358003950337318779, guid: f9131aeb4b5cd44e7b78e2ee49091d20, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ef2457abdb3844fe58c4ffcd617ce27a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 2, y: 2}
+  m_Size: {x: 1.9492188, y: 2.4492188}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -768,7 +768,8 @@ Transform:
   m_LocalPosition: {x: -1.0706239, y: 1.6383826, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1983874011}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &527901209
@@ -923,6 +924,8 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  weaponAnimator: {fileID: 527901206}
+  projectileSpawnPoint: {fileID: 1983874011}
 --- !u!61 &527901212
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -960,9 +963,9 @@ BoxCollider2D:
   m_Offset: {x: 0.015912324, y: 0.49158955}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.41015625, y: 0.107421875}
-    oldSize: {x: 2, y: 2}
-    newSize: {x: 2, y: 2}
+    pivot: {x: 0.38, y: 0.1}
+    oldSize: {x: 1.9492188, y: 2.4492188}
+    newSize: {x: 1.9492188, y: 2.4492188}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -1646,7 +1649,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c56eb73486d5c4c548ab26c5eaf1e5ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Spawner
-  objectToSpawn: {fileID: 3269443962575441130, guid: 44f40139de3a147fb911b6192809932a, type: 3}
+  objectToSpawn:
+  - obj: {fileID: 3269443962575441130, guid: 44f40139de3a147fb911b6192809932a, type: 3}
+    weight: 4
+  - obj: {fileID: 6673541991414507670, guid: 7b43af4abdb504789bd03c79598c770b, type: 3}
+    weight: 2
+  - obj: {fileID: 3092031898536050321, guid: 87a66bad1f0c243fea02354c9dee26d3, type: 3}
+    weight: 1
   maxYOffset: 4
   spawnRate: 2
 --- !u!4 &1034996044
@@ -5105,6 +5114,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb5ee45ccc29f41ae8db376e1157d2e3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cleaner
+--- !u!1 &1983874010
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1983874011}
+  m_Layer: 6
+  m_Name: WeaponSpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1983874011
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1983874010}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.395, y: 0.903, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 527901208}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1991975574
 GameObject:
   m_ObjectHideFlags: 0

@@ -51,9 +51,25 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -412900142540897209, guid: feeb1f5be6d8b47a1be614be7197a70f, type: 3}
+    - target: {fileID: 2871909598187661085, guid: 44f40139de3a147fb911b6192809932a, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3269443962575441130, guid: 44f40139de3a147fb911b6192809932a, type: 3}
       propertyPath: m_Name
       value: Akela Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4162878965946168154, guid: 44f40139de3a147fb911b6192809932a, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4162878965946168154, guid: 44f40139de3a147fb911b6192809932a, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 2.4492188
+      objectReference: {fileID: 0}
+    - target: {fileID: 4162878965946168154, guid: 44f40139de3a147fb911b6192809932a, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.1328125
       objectReference: {fileID: 0}
     - target: {fileID: 8201079940292832681, guid: 44f40139de3a147fb911b6192809932a, type: 3}
       propertyPath: speed
