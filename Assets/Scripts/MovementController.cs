@@ -32,6 +32,18 @@ public class MovementController : MonoBehaviour
     public void OnMove(InputAction.CallbackContext context)
     {
         direction = context.ReadValue<Vector2>();
+        if (direction.x == 0)
+        {
+            return;
+        }
+        if (direction.x < 0)
+        {
+            transform.rotation = Quaternion.Euler(0, 180, 0);
+        }
+        else
+        {
+            transform.rotation = Quaternion.identity;
+        }
     }
 
 
